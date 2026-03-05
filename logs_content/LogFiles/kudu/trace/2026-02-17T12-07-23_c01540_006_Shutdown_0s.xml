@@ -1,0 +1,3 @@
+<step title="Process Shutdown" date="2026-02-17T12:07:23.381" instance="c01540" pid="7016,2,53" uptime="00:20:59.5444497" lastrequesttime="00:20:50.7006322" >
+  <step title="Cleanup Xml Logs" date="2026-02-17T12:07:23.381" /><!-- duration: 16ms -->
+</step><!-- duration: 16ms -->

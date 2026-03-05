@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<deployment>
+  <id>1ba8f9d6790f476380b50c4c0db7c400</id>
+  <author>N/A</author>
+  <deployer>ZipDeploy</deployer>
+  <authorEmail>N/A</authorEmail>
+  <message>Created via a push deployment</message>
+  <progress></progress>
+  <status>Success</status>
+  <statusText></statusText>
+  <lastSuccessEndTime>2026-02-18T09:07:11.825087Z</lastSuccessEndTime>
+  <receivedTime>2026-02-18T09:07:10.1219496Z</receivedTime>
+  <startTime>2026-02-18T09:07:10.2625787Z</startTime>
+  <endTime>2026-02-18T09:07:11.825087Z</endTime>
+  <complete>True</complete>
+  <is_temp>False</is_temp>
+  <is_readonly>True</is_readonly>
+  <project_type>BASIC</project_type>
+  <vsproject_id></vsproject_id>
+</deployment>

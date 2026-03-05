@@ -1,0 +1,17 @@
+<step title="Incoming Request" date="2026-02-18T09:03:29.638" instance="c01540" url="/api/zipdeploy?isAsync=true" method="POST" type="request" pid="11568,2,15" Cache-Control="no-cache" Content-Length="462140" Content-Type="application/octet-stream" Accept="*/*" Accept-Encoding="gzip, deflate" Authorization="Bea..." Host="zaidapp123.scm.azurewebsites.net" User-Agent="AZURECLI/2.83.0 (HOMEBREW)" x-ms-client-request-id="a56319a4-0ca8-11f1-bb2b-32d1dbc9e57a" X-ARR-LOG-ID="a56319a4-0ca8-11f1-bb2b-32d1dbc9e57a" CLIENT-IP="37.186.58.190:55595" X-SITE-DEPLOYMENT-ID="zaidapp123" WAS-DEFAULT-HOSTNAME="zaidapp123.scm.azurewebsites.net" X-Forwarded-Proto="https" X-AppService-Proto="https" X-Forwarded-TlsVersion="1.3" X-WAWS-Unencoded-URL="/api/zipdeploy?isAsync=true" >
+  <step title="Cleanup Xml Logs" date="2026-02-18T09:03:29.653" /><!-- duration: 0ms -->
+  <step title="ZipPushDeploy" date="2026-02-18T09:03:30.122" >
+    <step title="ZipDeploy. Extract zip. " date="2026-02-18T09:03:30.122" /><!-- duration: 16ms -->
+    <step title="Starting PushDeployAsync" date="2026-02-18T09:03:30.138" /><!-- duration: 0ms -->
+    <step title="Updating shutdown sentinel last write time" date="2026-02-18T09:03:30.169" SemaphoreCount="7" /><!-- duration: 0ms -->
+    <step title="LockFile &apos;C:\home\site\locks\deployments.lock&apos; acquired" date="2026-02-18T09:03:30.169" /><!-- duration: 0ms -->
+    <step title="Saving request content to C:\local\Temp\zipdeploy\dredc45h.zip" date="2026-02-18T09:03:30.200" >
+      <step title="Total 462,140 bytes written to C:\local\Temp\zipdeploy\dredc45h.zip" date="2026-02-18T09:03:30.232" /><!-- duration: 0ms -->
+    </step><!-- duration: 31ms -->
+    <step title="LockFile &apos;C:\home\site\locks\deployments.lock&apos; released" date="2026-02-18T09:03:30.247" /><!-- duration: 0ms -->
+    <step title="Deleting shutdown sentinel file" date="2026-02-18T09:03:30.247" SemaphoreCount="8" /><!-- duration: 16ms -->
+    <step title="Starting FetchDeploy" date="2026-02-18T09:03:30.263" /><!-- duration: 0ms -->
+    <step title="Start deployment in the background" date="2026-02-18T09:03:30.282" /><!-- duration: 75ms -->
+  </step><!-- duration: 235ms -->
+  <step title="Outgoing response" date="2026-02-18T09:03:30.404" type="response" statusCode="202" statusText="Accepted" Server="Microsoft-IIS/10.0" x-ms-request-id="a56319a4-0ca8-11f1-bb2b-32d1dbc9e57a" Retry-After="30" Cache-Control="private" X-AspNet-Version="4.0.30319" Location="https://zaidapp123.scm.azurewebsites.net/api/deployments/latest?deployer=ZipDeploy&amp;time=2026-02-18_09-03-30Z" /><!-- duration: 0ms -->
+</step><!-- duration: 766ms -->

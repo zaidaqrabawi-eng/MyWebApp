@@ -1,0 +1,113 @@
+<step title="BackgroundTrace" date="2026-02-17T11:46:24.743" instance="c01540" url="/api/zipdeploy" method="POST" >
+  <step title="Updating shutdown sentinel last write time" date="2026-02-17T11:46:24.868" SemaphoreCount="7" /><!-- duration: 16ms -->
+  <step title="LockFile &apos;C:\home\site\locks\deployments.lock&apos; acquired" date="2026-02-17T11:46:24.883" /><!-- duration: 0ms -->
+  <step title="Creating temporary deployment" date="2026-02-17T11:46:24.883" /><!-- duration: 47ms -->
+  <step title="Performing fetch based deployment" date="2026-02-17T11:46:24.946" >
+    <step title="Fetching changes." date="2026-02-17T11:46:24.993" /><!-- duration: 16ms -->
+    <step title="Starting LocalZipHandler" date="2026-02-17T11:46:25.024" /><!-- duration: 0ms -->
+    <step title="Cleaning up temp folders from previous zip deployments and extracting pushed zip file C:\local\Temp\zipdeploy\grk3pyro.zip (0.44 MB) to C:\local\Temp\zipdeploy\extracted" date="2026-02-17T11:46:25.055" /><!-- duration: 0ms -->
+    <step title="Cleaning up temp folders from previous zip deployments and extracting pushed zip file C:\local\Temp\zipdeploy\grk3pyro.zip (0.44 MB) to C:\local\Temp\zipdeploy\extracted" date="2026-02-17T11:46:25.055" >
+      <step title="Extracting 48 entries to C:\local\Temp\zipdeploy\extracted directory" date="2026-02-17T11:46:25.071" >
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\Myapp.csproj ..." date="2026-02-17T11:46:25.071" /><!-- duration: 16ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\appsettings.json ..." date="2026-02-17T11:46:25.102" /><!-- duration: 0ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\Myapp.http ..." date="2026-02-17T11:46:25.102" /><!-- duration: 0ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\appsettings.Development.json ..." date="2026-02-17T11:46:25.118" /><!-- duration: 0ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\Program.cs ..." date="2026-02-17T11:46:25.118" /><!-- duration: 16ms -->
+        <step title="Omitting extracting file traces ..." date="2026-02-17T11:46:25.133" /><!-- duration: 0ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\bin\Debug\net10.0\DotNetEnv.dll ..." date="2026-02-17T11:46:25.180" /><!-- duration: 16ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\bin\Debug\net10.0\Sprache.dll ..." date="2026-02-17T11:46:25.196" /><!-- duration: 0ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\bin\Debug\net10.0\appsettings.Development.json ..." date="2026-02-17T11:46:25.211" /><!-- duration: 0ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\bin\Debug\net10.0\Myapp.deps.json ..." date="2026-02-17T11:46:25.227" /><!-- duration: 0ms -->
+        <step title="Extracting to C:\local\Temp\zipdeploy\extracted\Properties\launchSettings.json ..." date="2026-02-17T11:46:25.227" /><!-- duration: 0ms -->
+      </step><!-- duration: 172ms -->
+    </step><!-- duration: 203ms -->
+    <step title="Before sending BuildRequestReceived status to /api/updatedeploystatus" date="2026-02-17T11:46:25.258" /><!-- duration: 0ms -->
+    <step title="DeploymentManager.Deploy(id:08b53cce8d1147ee993c72fd8ee7b463)" date="2026-02-17T11:46:25.274" >
+      <step title="Collecting changeset information" date="2026-02-17T11:46:25.274" /><!-- duration: 31ms -->
+      <step title="Updating submodules" date="2026-02-17T11:46:25.305" >
+        <step title="Updating submodules." date="2026-02-17T11:46:25.352" /><!-- duration: 0ms -->
+      </step><!-- duration: 62ms -->
+      <step title="Preparing deployment for commit id &apos;08b53cce8d&apos;." date="2026-02-17T11:46:25.399" /><!-- duration: 17ms -->
+      <step title="Determining deployment builder" date="2026-02-17T11:46:25.446" >
+        <step title="Builder is BasicBuilder" date="2026-02-17T11:46:25.446" /><!-- duration: 16ms -->
+      </step><!-- duration: 16ms -->
+      <step title="Copying SSH keys" date="2026-02-17T11:46:25.477" /><!-- duration: 16ms -->
+      <step title="Building" date="2026-02-17T11:46:25.493" >
+        <step title="Generating deployment script." date="2026-02-17T11:46:25.524" /><!-- duration: 0ms -->
+        <step title="Generating deployment script" date="2026-02-17T11:46:25.524" >
+          <step title="Using the following command to generate deployment script: &apos;azure site deploymentscript -y --no-dot-deployment -r &quot;C:\local\Temp\zipdeploy\extracted&quot; -o &quot;C:\home\site\deployments\tools&quot; --basic --sitePath &quot;C:\local\Temp\zipdeploy\extracted&quot;&apos;." date="2026-02-17T11:46:25.571" /><!-- duration: 0ms -->
+          <step title="Executing external process" date="2026-02-17T11:46:25.586" type="process" path="starter.cmd" arguments="&quot;C:\Program Files (x86)\SiteExtensions\Kudu\2025.11.1.1\bin\node_modules\.bin\kuduscript.cmd&quot; -y --no-dot-deployment -r &quot;C:\local\Temp\zipdeploy\extracted&quot; -o &quot;C:\home\site\deployments\tools&quot; --basic --sitePath &quot;C:\local\Temp\zipdeploy\extracted&quot;" >
+            <step title="Generating deployment script for Web Site" date="2026-02-17T11:46:25.915" /><!-- duration: 16ms -->
+            <step title="Generated deployment script files" date="2026-02-17T11:46:25.946" /><!-- duration: 0ms -->
+          </step><!-- duration: 359ms -->
+          <step title="Saved cached version of the deployment script for command -y --no-dot-deployment -r &quot;C:\local\Temp\zipdeploy\extracted&quot; -o &quot;C:\home\site\deployments\tools&quot; --basic --sitePath &quot;C:\local\Temp\zipdeploy\extracted&quot;" date="2026-02-17T11:46:25.961" /><!-- duration: 0ms -->
+        </step><!-- duration: 438ms -->
+        <step title="Running deployment command..." date="2026-02-17T11:46:26.008" /><!-- duration: 0ms -->
+        <step title="Command: &quot;C:\home\site\deployments\tools\deploy.cmd&quot;" date="2026-02-17T11:46:26.008" /><!-- duration: 16ms -->
+        <step title="Executing external process" date="2026-02-17T11:46:26.024" type="process" path="starter.cmd" arguments="&quot;C:\home\site\deployments\tools\deploy.cmd&quot;" >
+          <step title="Handling Basic Web Site deployment." date="2026-02-17T11:46:26.165" /><!-- duration: 16ms -->
+          <step title="Creating app_offline.htm" date="2026-02-17T11:46:26.415" /><!-- duration: 0ms -->
+          <step title="KuduSync.NET from: &apos;C:\local\Temp\zipdeploy\extracted&apos; to: &apos;C:\home\site\wwwroot&apos;" date="2026-02-17T11:46:26.430" /><!-- duration: 0ms -->
+          <step title="Deleting file: &apos;hostingstart.html&apos;" date="2026-02-17T11:46:26.446" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;appsettings.Development.json&apos;" date="2026-02-17T11:46:26.446" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;appsettings.json&apos;" date="2026-02-17T11:46:26.461" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;Myapp.csproj&apos;" date="2026-02-17T11:46:26.477" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;Myapp.http&apos;" date="2026-02-17T11:46:26.477" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;Program.cs&apos;" date="2026-02-17T11:46:26.493" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\appsettings.Development.json&apos;" date="2026-02-17T11:46:26.508" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\appsettings.json&apos;" date="2026-02-17T11:46:26.524" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\DotNetEnv.dll&apos;" date="2026-02-17T11:46:26.524" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll&apos;" date="2026-02-17T11:46:26.540" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Microsoft.OpenApi.dll&apos;" date="2026-02-17T11:46:26.555" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Myapp&apos;" date="2026-02-17T11:46:26.555" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Myapp.deps.json&apos;" date="2026-02-17T11:46:26.571" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Myapp.dll&apos;" date="2026-02-17T11:46:26.586" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Myapp.pdb&apos;" date="2026-02-17T11:46:26.586" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Myapp.runtimeconfig.json&apos;" date="2026-02-17T11:46:26.602" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Myapp.staticwebassets.endpoints.json&apos;" date="2026-02-17T11:46:26.618" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;bin\Debug\net10.0\Sprache.dll&apos;" date="2026-02-17T11:46:26.618" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Myapp.csproj.nuget.dgspec.json&apos;" date="2026-02-17T11:46:26.633" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Myapp.csproj.nuget.g.props&apos;" date="2026-02-17T11:46:26.633" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;obj\Myapp.csproj.nuget.g.targets&apos;" date="2026-02-17T11:46:26.649" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\project.assets.json&apos;" date="2026-02-17T11:46:26.665" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\project.nuget.cache&apos;" date="2026-02-17T11:46:26.680" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs&apos;" date="2026-02-17T11:46:26.696" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\apphost&apos;" date="2026-02-17T11:46:26.696" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.AssemblyInfo.cs&apos;" date="2026-02-17T11:46:26.727" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.AssemblyInfoInputs.cache&apos;" date="2026-02-17T11:46:26.727" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.assets.cache&apos;" date="2026-02-17T11:46:26.743" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.csproj.AssemblyReference.cache&apos;" date="2026-02-17T11:46:26.758" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.csproj.CoreCompileInputs.cache&apos;" date="2026-02-17T11:46:26.758" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.csproj.FileListAbsolute.txt&apos;" date="2026-02-17T11:46:26.774" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.csproj.Up2Date&apos;" date="2026-02-17T11:46:26.774" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.dll&apos;" date="2026-02-17T11:46:26.790" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.GeneratedMSBuildEditorConfig.editorconfig&apos;" date="2026-02-17T11:46:26.805" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.genruntimeconfig.cache&apos;" date="2026-02-17T11:46:26.805" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.GlobalUsings.g.cs&apos;" date="2026-02-17T11:46:26.821" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.MvcApplicationPartsAssemblyInfo.cache&apos;" date="2026-02-17T11:46:26.837" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.MvcApplicationPartsAssemblyInfo.cs&apos;" date="2026-02-17T11:46:26.852" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\Myapp.pdb&apos;" date="2026-02-17T11:46:26.852" /><!-- duration: 16ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\rjsmcshtml.dswa.cache.json&apos;" date="2026-02-17T11:46:26.868" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\rjsmrazor.dswa.cache.json&apos;" date="2026-02-17T11:46:26.883" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\rpswa.dswa.cache.json&apos;" date="2026-02-17T11:46:26.899" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\staticwebassets.build.endpoints.json&apos;" date="2026-02-17T11:46:26.899" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\staticwebassets.build.json&apos;" date="2026-02-17T11:46:26.915" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\staticwebassets.build.json.cache&apos;" date="2026-02-17T11:46:26.930" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\swae.build.ex.cache&apos;" date="2026-02-17T11:46:26.930" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\ref\Myapp.dll&apos;" date="2026-02-17T11:46:26.946" /><!-- duration: 0ms -->
+          <step title="Copying file: &apos;obj\Debug\net10.0\refint\Myapp.dll&apos;" date="2026-02-17T11:46:26.962" /><!-- duration: 0ms -->
+          <step title="Omitting next output lines..." date="2026-02-17T11:46:26.962" /><!-- duration: 0ms -->
+          <step title="Finished successfully." date="2026-02-17T11:46:26.977" /><!-- duration: 0ms -->
+        </step><!-- duration: 953ms -->
+        <step title="Running post deployment command(s)..." date="2026-02-17T11:46:27.008" /><!-- duration: 16ms -->
+        <step title="Triggering recycle (preview mode disabled)." date="2026-02-17T11:46:27.055" /><!-- duration: 0ms -->
+        <step title="Ignoring FS watcher based recycle request as this is a classic Windows app." date="2026-02-17T11:46:27.071" /><!-- duration: 0ms -->
+        <step title="Deployment successful. DEPLOYMENTINFO: deploymentPath = ZipDeploy. Extract zip. , deployer = ZipDeploy, os = windows, sku = Free, siteName = zaidapp123, siteHostName = zaidapp123.azurewebsites.net, deploymentStatus = Success" date="2026-02-17T11:46:27.102" /><!-- duration: 16ms -->
+      </step><!-- duration: 1719ms -->
+    </step><!-- duration: 1938ms -->
+    <step title="Cleaning up temp files" date="2026-02-17T11:46:27.212" /><!-- duration: 16ms -->
+    <step title="Skip function trigger and logicapp sync because function is not enabled." date="2026-02-17T11:46:27.274" /><!-- duration: 16ms -->
+  </step><!-- duration: 2406ms -->
+  <step title="LockFile &apos;C:\home\site\locks\deployments.lock&apos; released" date="2026-02-17T11:46:27.368" /><!-- duration: 0ms -->
+  <step title="Deleting shutdown sentinel file" date="2026-02-17T11:46:27.368" SemaphoreCount="8" /><!-- duration: 16ms -->
+</step><!-- duration: 2656ms -->

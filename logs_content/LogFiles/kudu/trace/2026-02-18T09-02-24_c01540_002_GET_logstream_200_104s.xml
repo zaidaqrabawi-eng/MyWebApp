@@ -1,0 +1,8 @@
+<step title="Incoming Request" date="2026-02-18T09:02:24.119" instance="c01540" url="/logstream" method="GET" type="request" pid="11568,2,7" Connection="Keep-Alive" Accept-Encoding="identity" Authorization="Bea..." Host="zaidapp123.scm.azurewebsites.net" User-Agent="AZURECLI/2.83.0 (HOMEBREW)" x-ms-client-request-id="83d5f0fe-0ca8-11f1-8bce-32d1dbc9e57a" X-ARR-LOG-ID="83d5f0fe-0ca8-11f1-8bce-32d1dbc9e57a" CLIENT-IP="37.186.58.190:54011" X-SITE-DEPLOYMENT-ID="zaidapp123" WAS-DEFAULT-HOSTNAME="zaidapp123.scm.azurewebsites.net" X-Forwarded-Proto="https" X-AppService-Proto="https" X-Forwarded-TlsVersion="1.3" X-WAWS-Unencoded-URL="/logstream" X-MS-COLDSTART="1" >
+  <step title="LogStreamHandler.BeginProcessRequest" date="2026-02-18T09:02:24.291" >
+    <step title="LockFile &apos;C:\home\site\locks\hooks.lock&apos; acquired" date="2026-02-18T09:02:24.385" /><!-- duration: 0ms -->
+    <step title="LockFile &apos;C:\home\site\locks\hooks.lock&apos; released" date="2026-02-18T09:02:24.416" /><!-- duration: 16ms -->
+  </step><!-- duration: 141ms -->
+  <step title="LogStreamHandler.EndProcessRequest" date="2026-02-18T09:04:08.214" /><!-- duration: 16ms -->
+  <step title="Outgoing response" date="2026-02-18T09:04:08.229" type="response" statusCode="200" statusText="OK" Server="Microsoft-IIS/10.0" Cache-Control="private" X-AspNet-Version="4.0.30319" Content-Type="text/plain; charset=utf-8" /><!-- duration: 0ms -->
+</step><!-- duration: 104110ms -->
