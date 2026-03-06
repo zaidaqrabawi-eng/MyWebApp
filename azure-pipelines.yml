@@ -1,0 +1,50 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  buildConfiguration: 'Release'
+  webAppName: 'zaidapp123' # Matches your .azure/config
+
+steps:
+# 1. Install .NET SDK
+- task: UseDotNet@2
+  displayName: 'Install .NET SDK'
+  inputs:
+    packageType: 'sdk'
+    version: '8.x' # Or 10.x if you are using the latest preview
+
+# 2. Restore & Build
+- task: DotNetCoreCLI@2
+  displayName: 'Build Project'
+  inputs:
+    command: 'build'
+    projects: '**/*.csproj'
+    arguments: '--configuration $(buildConfiguration)'
+
+# 3. Run Tests
+- task: DotNetCoreCLI@2
+  displayName: 'Run Tests'
+  inputs:
+    command: 'test'
+    projects: '**/*.csproj'
+    arguments: '--configuration $(buildConfiguration) --no-build'
+
+# 4. Publish (Prepare for deployment)
+- task: DotNetCoreCLI@2
+  displayName: 'Publish App'
+  inputs:
+    command: 'publish'
+    publishWebProjects: true
+    arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
+    zipAfterPublish: true
+
+# 5. Deploy to Azure Web App
+- task: AzureWebApp@1
+  displayName: 'Deploy to zaidapp123'
+  inputs:
+    azureSubscription: 'Your-Azure-Subscription-Service-Connection' # You'll need to select this in DevOps
+    appName: $(webAppName)
+    package: '$(Build.ArtifactStagingDirectory)/**/*.zip'
