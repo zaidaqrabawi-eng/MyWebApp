@@ -32,7 +32,7 @@ var summaries = new[]
     "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
 };
 
-app.MapGet("/", () => "Hello from Azure! Try /weatherforecast or /env to see your settings.");
+
 
 app.MapGet("/env", () => new { 
     Environment = environment, 
