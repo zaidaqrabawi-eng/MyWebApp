@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyWebApp | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="container">
+        <div class="glass-card">
+            <header>
+                <h1>MyWebApp</h1>
+                <p class="subtitle">Next-generation .NET Cloud Deployment</p>
+            </header>
+
+            <div class="status-grid">
+                <div class="stat-item">
+                    <p class="stat-label">System Status</p>
+                    <div class="stat-value pulse">
+                        <span class="pulse-dot"></span>
+                        Operational
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <p class="stat-label">Environment</p>
+                    <div class="stat-value" id="env-name">Loading...</div>
+                </div>
+                <div class="stat-item">
+                    <p class="stat-label">Uptime</p>
+                    <div class="stat-value">99.9%</div>
+                </div>
+                <div class="stat-item">
+                    <p class="stat-label">Location</p>
+                    <div class="stat-value">Azure Cloud</div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <a href="/weatherforecast" class="btn btn-primary" target="_blank">View API Data</a>
+                <a href="/env" class="btn btn-secondary" target="_blank">Environment JSON</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Smoothly fetch environment data to show it's a real app
+        fetch('/env')
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById('env-name').textContent = data.environment || 'Production';
+            })
+            .catch(() => {
+                document.getElementById('env-name').textContent = 'Live';
+            });
+    </script>
+</body>
+</html>
